@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="popup.css"><title>DM Sweep</title></head>
+<body>
+  <h1>DM Sweep</h1>
+  <form id="lookup">
+    <label for="target">User ID</label>
+    <div class="lookup"><input id="target" type="text" inputmode="numeric" placeholder="Paste user ID" autocomplete="off" spellcheck="false" required><button id="find" type="submit" class="secondary" disabled>Find</button></div>
+  </form>
+  <p id="preview" class="person" hidden></p>
+  <p class="notice">Your messages will be permanently deleted.</p>
+  <div class="actions"><button id="start" disabled>Delete my messages</button><button id="stop" class="secondary" hidden>Stop</button></div>
+  <div class="progress" role="status" aria-live="polite"><p id="status">Connecting…</p><p id="count" hidden></p></div>
+  <button id="connect" class="text-button" hidden>Reconnect</button>
+  <script src="popup.js"></script>
+</body></html>

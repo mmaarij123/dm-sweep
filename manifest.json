@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "DM Sweep — Discord message deleter",
+  "version": "2.1.0",
+  "description": "Find a one-to-one Discord DM by recipient user ID and delete your own messages with progress and Stop controls.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {"default_popup": "popup.html", "default_title": "DM Sweep"}
+}
